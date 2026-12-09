@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.2 - 2026-12-09
+
+- The calculator has a logo (`logo.svg`): seven pods packed together with one address being handed out. It sits next to the heading and is the browser-tab icon. No change to the calculator.
+
 ## 1.4.1 - 2026-10-28
 
 - The analytics tag now loads only after a real interaction (pointer move, touch, key press, scroll) or 8 seconds of visible time, and never in automated browsers, so scrapers no longer show up in the reports. No change to the calculator.

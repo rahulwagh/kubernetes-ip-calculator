@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kubernetes IP Calculator">
+  <defs><linearGradient id="kic-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#2f5bea"/></linearGradient></defs>
+  <rect width="64" height="64" rx="15" fill="url(#kic-g)"/>
+  <g stroke-width="1.9" stroke-linejoin="round">
+    <polygon points="32,25.7 37.46,28.85 37.46,35.15 32,38.3 26.54,35.15 26.54,28.85" fill="#ffcf5c" stroke="#ffcf5c"/>
+    <polygon points="46.86,25.7 52.31,28.85 52.31,35.15 46.86,38.3 41.4,35.15 41.4,28.85" fill="#fff" stroke="#fff"/>
+    <polygon points="39.43,38.57 44.88,41.72 44.88,48.02 39.43,51.17 33.97,48.02 33.97,41.72" fill="#fff" stroke="#fff"/>
+    <polygon points="24.57,38.57 30.03,41.72 30.03,48.02 24.57,51.17 19.12,48.02 19.12,41.72" fill="#fff" stroke="#fff" opacity="0.42"/>
+    <polygon points="17.14,25.7 22.6,28.85 22.6,35.15 17.14,38.3 11.69,35.15 11.69,28.85" fill="#fff" stroke="#fff"/>
+    <polygon points="24.57,12.83 30.03,15.98 30.03,22.28 24.57,25.43 19.12,22.28 19.12,15.98" fill="#fff" stroke="#fff"/>
+    <polygon points="39.43,12.83 44.88,15.98 44.88,22.28 39.43,25.43 33.97,22.28 33.97,15.98" fill="#fff" stroke="#fff" opacity="0.42"/>
+  </g>
+</svg>
